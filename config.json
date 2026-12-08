@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "olafurpg/setup-scala",
+    "synced_tag": "v14",
+    "synced_commit": "32ffa16635ff8f19cc21ea253a987f0fdf29844c",
+    "archived": false
+  },
+  "build": {
+    "package_manager": "yarn@4.18.0",
+    "node_version": "24",
+    "script": "build"
+  }
+}
